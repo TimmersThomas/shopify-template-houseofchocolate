@@ -13,18 +13,6 @@
   "sections": {
     "announcement_bar_jrcmQh": {
       "type": "announcement-bar",
-      "blocks": {
-        "announcement_x3dW7a": {
-          "type": "announcement",
-          "settings": {
-            "text": "Ons Sinterklaas assortiment is enkel nog in de winkel te verkrijgen!",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "announcement_x3dW7a"
-      ],
       "name": "t:sections.announcement-bar.presets.name",
       "settings": {
         "auto_rotate": false,

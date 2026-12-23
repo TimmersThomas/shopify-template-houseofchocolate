@@ -13,6 +13,18 @@
   "sections": {
     "announcement_bar_jrcmQh": {
       "type": "announcement-bar",
+      "blocks": {
+        "announcement_44YCgh": {
+          "type": "announcement",
+          "settings": {
+            "text": "Let op: als je nu een bestelling plaatst, is deze klaar voor ophaling vanaf dinsdag 29/12!",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement_44YCgh"
+      ],
       "name": "t:sections.announcement-bar.presets.name",
       "settings": {
         "auto_rotate": false,

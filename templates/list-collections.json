@@ -30,17 +30,10 @@
             "heading_size": "h1",
             "heading_type": "h1"
           }
-        },
-        "text_GdGiKF": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Wegens overdonderend succes zijn wij tijdelijk gesloten. Als je nu een bestelling plaatst, staat deze klaar <strong>vanaf dinsdag 29/12</strong> (en dit voor al onze afhaalpunten). Bedankt voor het begrip én jullie enthousiasme!</p>"
-          }
         }
       },
       "block_order": [
-        "template--15123146047653__f85ba68d-9a67-41e9-8213-a9782df8ed7b-1665998250e32152c1-0",
-        "text_GdGiKF"
+        "template--15123146047653__f85ba68d-9a67-41e9-8213-a9782df8ed7b-1665998250e32152c1-0"
       ],
       "settings": {
         "desktop_content_position": "center",
@@ -54,12 +47,6 @@
     "166180048183ec3cbd": {
       "type": "collection-list",
       "blocks": {
-        "featured_collection_APzGzV": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": "eindejaar"
-          }
-        },
         "featured_collection_qRwyUf": {
           "type": "featured_collection",
           "settings": {
@@ -104,7 +91,6 @@
         }
       },
       "block_order": [
-        "featured_collection_APzGzV",
         "featured_collection_qRwyUf",
         "16618004816477acf1-1",
         "featured_collection_WDhnqf",
